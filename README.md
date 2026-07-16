@@ -1,0 +1,1 @@
+# quanttide-handbook-of-course-development
